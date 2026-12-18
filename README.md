@@ -11,3 +11,8 @@ Sito statico di AutOK (IT/EN), sulla struttura del sito di SalvadApp. Nessuna bu
 - Tolte tutte le frasi su "un veicolo gratis, poi sblocchi" (badge, "Aggiungi la tua auto", sezione dedicata): ora "Gratuita, senza acquisti" (nella versione attuale).
 - I quattro PDF in `assets/` sono rigenerati dai testi di Privacy e Termini senza acquisti, con data 2 novembre 2026 ed email `sviluppo.app.am@gmail.com` (la stessa del sito).
 - Aggiunte due pagine web normali, `privacy.html` e `termini.html` (italiano e inglese, con il selettore IT/EN): Google Play non accetta un PDF come indirizzo delle norme sulla privacy. Indirizzo da dare a Play Console: `https://firehouse2810.github.io/autok-sito/privacy.html`. I PDF restano scaricabili dalla sezione Documenti.
+
+## 18/12/2026 (app 3.1)
+- Testi di index.html passati da "auto" a "veicoli" (titolo, descrizione, titolo hero, "Aggiungi il tuo veicolo", elenco dei tipi: auto, moto, scooter, ciclomotori, monopattini, furgoni, camion, camper; nota sulle ruote anteriore/posteriore dei due ruote). Resta "In arrivo su Google Play" (solo testo, nessun logo).
+- privacy.html e termini.html (italiano): "auto" -> "veicoli" in due frasi; i quattro PDF in assets/ (e in res/raw dell'app) sono rigenerati con tools/legal/generate_legal.py.
+- Data dei documenti legali aggiornata a 18 dicembre 2026 (md, PDF e pagine web).
