@@ -16,3 +16,6 @@ Sito statico di AutOK (IT/EN), sulla struttura del sito di SalvadApp. Nessuna bu
 - Testi di index.html passati da "auto" a "veicoli" (titolo, descrizione, titolo hero, "Aggiungi il tuo veicolo", elenco dei tipi: auto, moto, scooter, ciclomotori, monopattini, furgoni, camion, camper; nota sulle ruote anteriore/posteriore dei due ruote). Resta "In arrivo su Google Play" (solo testo, nessun logo).
 - privacy.html e termini.html (italiano): "auto" -> "veicoli" in due frasi; i quattro PDF in assets/ (e in res/raw dell'app) sono rigenerati con tools/legal/generate_legal.py.
 - Data dei documenti legali aggiornata a 18 dicembre 2026 (md, PDF e pagine web).
+
+## 25/12/2026 - Feste
+- `index.html`: dall'8 dicembre al 6 gennaio (data del visitatore) fondo blu notte, neve, icona col cappello (`assets/icon_natale.png`) e «AVLAM App vi augura Buone Feste» (IT/EN). Si accende e si spegne da solo. Prova: aggiungere `?natale=1` o `?natale=0` all'indirizzo. Privacy e Termini invariati.
